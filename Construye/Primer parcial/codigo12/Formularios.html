@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios en HTML</title>
+</head>
+<body>
+    
+<!--
+    Codigo:   12
+    Objetivo: Manipular y conocer los formularios en html
+    Fecha:    23/09/25
+    Autor:    Albino Cano Teran-->
+
+    <h1>Formularios</h1>
+    <p>Un bloque dentro de una pagina web, cuya funcion principal es recolectar
+       informacion para ser procesada en un servidor local o remoto</p>
+
+    <form>
+        <h2>Ejemplo 1</h2>
+     <form action="#">
+        Nombre <input type="text"><br>
+        Apaterno <input type="text"><br>
+        Amaterno <input type="text"><br>
+         Genero <select name="" id=""><br>
+           <option value="">Masculino</option>
+           <option value="">Femenino</option>
+          </select> <br>
+          <input type="submit" value="Enviar">
+     </form>
+
+     <form>
+        <h2>Ejemplo 2</h2>
+     <form action="#">
+        Nombre <br><input type="text"><br>
+        Apaterno <br><input type="text"><br>
+        Amaterno <br><input type="text"><br>
+         Genero <br><select name="" id=""><br>
+           <option value="">Masculino</option>
+           <option value="">Femenino</option>
+          </select> <br><br>
+          <input type="submit" value="Enviar">
+     </form>
+
+     <form>
+        <h2>Ejemplo 3</h2>
+     <form action="#">
+        <table>
+            <tr>
+        <td>Nombre</td>
+        <td><input type="text"></td>
+        <td>Apaterno</td>
+        <td><input type="text"></td>
+        <td>Amaterno</td>
+        <td><input type="text"></td>
+        </table>
+            </tr>
+
+            <tr>
+                <td>Genero</td>
+                <td>
+                    <select name="" id="">
+                    <option value="">Masculino</option>
+                    <option value="">Femenino</option>
+                    </select>
+                <td>
+                <td></td>
+                <td><input type="submit" value="Enviar"></td>
+                 
+            </tr>
+         </form>
+
+         <h2>Ejemplo 4</h2>
+         <form action="#">
+        
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre">
+                <label for="ap">Apaterno</label>
+                <input type="" name="ap">
+                <label for="am">Amaterno</label>
+                <input type="text" name="am">
+                <label for="edad">edad</label>
+                <input type="number" name="edad" id="">
+                <label for="fn">FechaNacimiento</label>
+                <input type="date" name="fn" id="">
+                <label for="hn">Hora Nacimiento</label>
+                <input type="time" name="hn" id="">
+                <label for="Email">Correo Electronico</label>
+                <input type="email" name="Email" id="">
+                <label for="redes">Redes Sociales</label>
+                <input type="url" name="redes" id="">
+                <label for="color">Color Favorito</label>
+                <input type="color" name="color" id="">
+                <label for="sabes">Sabes programar</label>
+                <input type="range" name="sabes" id="">
+                <input type="button" value="Enviar">
+        
+         </form>
+
+         <h2>Ejemplo 5</h2>
+         <table border="1" width="100%" id="table">
+            <tr>
+                <td><label for="nombre">Nombre</label></td>
+                <td><input type="text" name="nombre"></td>
+                <td><label for="ap">Apaterno</label></td>
+                <td><input type="" name="ap"></td>
+                <td><label for="am">Amaterno</label></td>
+                <td><input type="text" name="am"></td>
+                <td><label for="edad">edad</label></td>
+                <td><input type="number" name="edad" id=""></td>
+                <td><label for="fn">FechaNacimiento</label></td>
+                <td><input type="date" name="fn" id=""></td>
+            </tr>
+            <tr>
+
+                <td><label for="hn">Hora Nacimiento</label></td>
+                <td><input type="time" name="hn" id=""></td>
+                <td><label for="Email">Correo Electronico</label></td>
+                <td><input type="email" name="Email" id=""></td>
+                <td><label for="redes">Redes Sociales</label></td>
+                <td><input type="url" name="redes" id=""></td>
+                <td><label for="color">Color Favorito</label></td>
+                <td><input type="color" name="color" id=""></td>
+                <td><label for="sabes">Sabes programar</label></td>
+                <td><input type="range" name="sabes" id=""></td>
+                <td><input type="button" value="Enviar"></td>
+                </tr>
+         </table>
+     <br>
+ <a href="../../../index.html"><img src="../../../img/link.webp" alt="prog"></a>
+    
+</body>
+</html>
